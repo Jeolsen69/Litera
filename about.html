@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О нас — Литера</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">Лите<span>ра</span></div>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html" class="current">О нас</a>
+        <a href="contact.html">Контакты</a>
+      </nav>
+      <button class="cart-btn" onclick="toggleCart()">
+        Корзина <span id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container prose">
+    <h2 class="section-title">О магазине «Литера»</h2>
+    <p>«Литера» — учебный проект интернет-магазина книг, разработанный в рамках производственной практики. Цель проекта — продемонстрировать построение клиентской части веб-приложения с использованием HTML, CSS и JavaScript.</p>
+    <p>Сайт включает динамический каталог, который формируется из единого массива данных: поиск по названию и автору, фильтрацию по жанрам, сортировку по цене и алфавиту, а также корзину покупателя с подсчётом итоговой суммы и сохранением между сеансами.</p>
+    <p>Дизайн вдохновлён атмосферой библиотеки: глубокий зелёный, латунные акценты и «бумажный» фон. Обложки книг генерируются программно средствами CSS, поэтому страницы не зависят от внешних изображений и загружаются быстро.</p>
+  </main>
+
+  <aside id="cart-panel">
+    <button class="cart-close" onclick="toggleCart()">✕</button>
+    <h2>Корзина</h2>
+    <div id="cart-items"></div>
+    <div id="cart-total"></div>
+  </aside>
+
+  <footer>© 2026 Литера — учебный проект. Все книги представлены в демонстрационных целях.</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

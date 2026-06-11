@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Литера</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">Лите<span>ра</span></div>
+      <nav>
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">О нас</a>
+        <a href="contact.html" class="current">Контакты</a>
+      </nav>
+      <button class="cart-btn" onclick="toggleCart()">
+        Корзина <span id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Связаться с нами</h2>
+    <div class="contact-card">
+      <form id="contact-form" novalidate>
+        <label for="cf-name">Ваше имя</label>
+        <input type="text" id="cf-name" placeholder="Иван Иванов">
+
+        <label for="cf-email">E-mail</label>
+        <input type="email" id="cf-email" placeholder="ivan@example.com">
+
+        <label for="cf-message">Сообщение</label>
+        <textarea id="cf-message" rows="5" placeholder="Опишите вопрос или предложение…"></textarea>
+
+        <button type="submit">Отправить сообщение</button>
+        <p class="note" id="form-note"></p>
+      </form>
+    </div>
+  </main>
+
+  <aside id="cart-panel">
+    <button class="cart-close" onclick="toggleCart()">✕</button>
+    <h2>Корзина</h2>
+    <div id="cart-items"></div>
+    <div id="cart-total"></div>
+  </aside>
+
+  <footer>© 2026 Литера — учебный проект. Все книги представлены в демонстрационных целях.</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

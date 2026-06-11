@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Литера — интернет-магазин книг</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">Лите<span>ра</span></div>
+      <nav>
+        <a href="index.html" class="current">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">О нас</a>
+        <a href="contact.html">Контакты</a>
+      </nav>
+      <button class="cart-btn" onclick="toggleCart()">
+        Корзина <span id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Книги, которые находят читателя</h1>
+    <p>«Литера» — онлайн-магазин с подборкой классики, фантастики, детективов и нон-фикшн. Ищите по названию или автору, фильтруйте по жанрам и собирайте свою корзину.</p>
+    <a class="btn-primary" href="catalog.html">Перейти в каталог</a>
+  </section>
+
+  <main class="container">
+    <h2 class="section-title">Популярные книги</h2>
+    <div class="book-grid" id="featured-grid"></div>
+
+    <h2 class="section-title" style="margin-top:42px;">Новинки</h2>
+    <div class="book-grid" id="new-grid"></div>
+  </main>
+
+  <!-- Выдвижная корзина -->
+  <aside id="cart-panel">
+    <button class="cart-close" onclick="toggleCart()">✕</button>
+    <h2>Корзина</h2>
+    <div id="cart-items"></div>
+    <div id="cart-total"></div>
+  </aside>
+
+  <footer>© 2026 Литера — учебный проект. Все книги представлены в демонстрационных целях.</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
